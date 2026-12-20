@@ -1,0 +1,9 @@
+server:
+  port: 9091
+
+spring:
+  application:
+    name: greet
+
+  config:
+    import: "configserver:http://localhost:8081"
